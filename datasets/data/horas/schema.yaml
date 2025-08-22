@@ -1,0 +1,36 @@
+name: horas
+source:
+  type: parquet
+  path: data.parquet
+description: Registro de horas trabajadores
+columns:
+- name: id_registro
+  type: integer
+- name: document_id
+  type: integer
+- name: employee_name
+  type: string
+- name: fecha_registro
+  type: string
+- name: hora_inicio
+  type: string
+- name: hora_fin
+  type: string
+- name: horas_diurnas
+  type: string
+- name: horas_nocturnas
+  type: string
+- name: horas_extra_diurnas
+  type: string
+- name: horas_extra_nocturnas
+  type: string
+- name: horas_diurnas_dominicales
+  type: string
+- name: horas_nocturnas_dominicales
+  type: string
+- name: horas_extra_diurnas_dominicales
+  type: string
+- name: horas_extra_nocturnas_dominicales
+  type: string
+- name: status_salida
+  type: boolean
